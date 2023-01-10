@@ -1,1 +1,1 @@
-@copyrights 
+&copy;.copyrights trademark
